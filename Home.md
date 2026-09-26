@@ -1,3 +1,5 @@
+> 🌐 **Sprache / Language:** [🇩🇪 Deutsch](Home) | [🇬🇧 English](Home-en)
+
 # Willkommen im Wiki des Böhtlingk-Pāṇini-Projekts
 
 Dieses Wiki dokumentiert die wissenschaftliche Erschließung, OCR-Vollerfassung, kanonische Konsolidierung und Edition von **Otto von Böhtlingks Pâṇini's Grammatik (Leipzig 1887)** auf Basis der Digitalisate der Universitätsbibliothek Heidelberg.
@@ -27,3 +29,4 @@ Die ausführliche Dokumentation umfasst:
 | **Master-Datensatz** | [`data/ashtadhyayi_complete_boethlingk1887.json`](https://github.com/marcodem/boethlingk/blob/main/data/ashtadhyayi_complete_boethlingk1887.json) | Strukturierte JSON-Daten aller 3.997 Sūtras |
 | **QA-Viewer** | [`viewer.html`](https://github.com/marcodem/boethlingk/blob/main/viewer.html) | Autarker Split-Pane-Editor nach QA-Viewer-Standard |
 | **Code-Repository** | [marcodem/boethlingk](https://github.com/marcodem/boethlingk) | Vollständige Pipeline-Skripte und Dokumentation |
+| **Online-Docs** | [marcodem.github.io/boethlingk](https://marcodem.github.io/boethlingk/) | Mehrsprachige MkDocs-Dokumentation |
