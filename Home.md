@@ -10,7 +10,9 @@ Dieses Wiki dokumentiert die wissenschaftliche Erschließung, OCR-Vollerfassung,
 
 ## 📖 Hauptdokumentation
 
-👉 **[[Wissenschaftliche Fallstudie: Vollständige Digitalisierung, TEI-P5-Edition & 1:1 Sandwich-PDF|Case-Study-Boethlingk-Panini-1887]]**
+* 👉 **[[Wissenschaftliche Fallstudie: Vollständige Digitalisierung, TEI-P5-Edition & 1:1 Sandwich-PDF|Case-Study-Boethlingk-Panini-1887]]**
+* 👉 **[[QA- & Korrektur-Workflow (Single Source of Truth & QA-Viewer)|QA-and-Correction-Workflow]]**
+* 👉 **[[Urheberrecht, Gemeinfreiheit & Provenienz (UB Heidelberg Scans)|Copyright-and-Provenance]]**
 
 Die ausführliche Dokumentation umfasst:
 1. **Ausgangslage & Problemstellung:** Grenzen bisheriger Tesseract-OCR-PDFs bei historischer Dreischriftigkeit (Devanāgarī, Fraktur/Antiqua, IAST).
@@ -19,6 +21,7 @@ Die ausführliche Dokumentation umfasst:
 4. **Das 1:1 Sandwich-PDF:** Verlustfreie Bildreproduktion mit unsichtbarer Vektortext-Ebene (PDF Text Render Mode 3).
 5. **Wissenschaftliche TEI-P5-Edition:** 100 % schema-valide XML-Edition mit IIIF-Verknüpfungen.
 6. **QA-Viewer:** Webbasierter Split-Pane-Editor mit Faksimile-Zoom und Silent Auto-Repair beim Speichern.
+7. **Rechtliche Grundlagen & Provenienz:** Gemeinfreiheit nach § 64 UrhG, 2D-Digitalisate nach § 68 UrhG und Bereinigung von Bibliotheksstempeln.
 
 ---
 
@@ -27,6 +30,7 @@ Die ausführliche Dokumentation umfasst:
 | Artefakt | Pfad im Repository | Beschreibung |
 | :--- | :--- | :--- |
 | **TEI-P5 XML** | [`data/tei/boehtlingk1887_p5.xml`](https://github.com/birchville-org/boethlingk/blob/main/data/tei/boehtlingk1887_p5.xml) | Schema-valide Langzeitarchivierungs-Edition |
+| **Typst-Neuausgabe** | [`data/output/boethlingk1887_typeset_edition.pdf`](https://github.com/birchville-org/boethlingk) | Neu gesetzte, bereinigte Gesamtausgabe (737 Seiten) |
 | **Sandwich-PDF** | [Release Asset (278 MB)](https://github.com/birchville-org/boethlingk/releases/latest/download/boehtlingk1887_sandwich.pdf) | Durchsuchbares 1:1 Sandwich-PDF (478 Seiten) |
 | **Master-Datensatz** | [`data/ashtadhyayi_complete_boethlingk1887.json`](https://github.com/birchville-org/boethlingk/blob/main/data/ashtadhyayi_complete_boethlingk1887.json) | Strukturierte JSON-Daten aller 3.997 Sūtras |
 | **QA-Viewer** | [`viewer.html`](https://github.com/birchville-org/boethlingk/blob/main/viewer.html) | Autarker Split-Pane-Editor nach QA-Viewer-Standard |
