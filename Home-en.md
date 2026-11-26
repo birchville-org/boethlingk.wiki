@@ -29,10 +29,11 @@ The comprehensive documentation covers:
 
 | Artifact | Repository Path | Description |
 | :--- | :--- | :--- |
+| **1:1 Facsimile Typeset** | [Release Asset (8.58 MB)](https://github.com/birchville-org/boethlingk/releases/latest/download/boethlingk1887_facsimile_dense.pdf) | Vector typeset with 1:1 page parity (484 pages) |
+| **Reading Edition (Typeset)** | [Release Asset (8.81 MB)](https://github.com/birchville-org/boethlingk/releases/latest/download/boethlingk1887_typeset_edition.pdf) | Continuous vector reading edition (512 pages) |
 | **TEI-P5 XML** | [`data/tei/boehtlingk1887_p5.xml`](https://github.com/birchville-org/boethlingk/blob/main/data/tei/boehtlingk1887_p5.xml) | Schema-valid archival preservation edition |
-| **Typeset Edition** | [`data/output/boethlingk1887_typeset_edition.pdf`](https://github.com/birchville-org/boethlingk) | Newly typeset, clean complete book edition (737 pages) |
-| **Sandwich PDF** | [Release Asset (278 MB)](https://github.com/birchville-org/boethlingk/releases/latest/download/boehtlingk1887_sandwich.pdf) | Searchable 1:1 Sandwich PDF (478 pages) |
+| **Sandwich PDF** | [Release Asset (249 MB)](https://github.com/birchville-org/boethlingk/releases/latest/download/boehtlingk1887_sandwich.pdf) | Searchable 1:1 Sandwich PDF (478 pages) |
 | **Master Dataset** | [`data/ashtadhyayi_complete_boethlingk1887.json`](https://github.com/birchville-org/boethlingk/blob/main/data/ashtadhyayi_complete_boethlingk1887.json) | Structured JSON dataset covering all 3,997 Sūtras |
 | **QA Viewer** | [`viewer.html`](https://github.com/birchville-org/boethlingk/blob/main/viewer.html) | Standalone split-pane editor conforming to Payer Standard |
 | **Code Repository** | [birchville-org/boethlingk](https://github.com/birchville-org/boethlingk) | Complete pipeline scripts and documentation |
-| **Online Docs** | [birchville-org.github.io/boethlingk](https://birchville-org.github.io/boethlingk/) | Multilingual documentation (Material for MkDocs) |
+| **Online Docs** | [docs.birchville.org/boethlingk](https://docs.birchville.org/boethlingk/) | Multilingual documentation (Material for MkDocs) |
